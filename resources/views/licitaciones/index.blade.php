@@ -11,14 +11,15 @@
             <p class="text-muted small mb-0 mt-1">Seleccione unidad a consultar</p>
         </div>
     </div>
+    --}}
 
-      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
         <div>
             <h1 class="h2 fw-bold text-gray-800 mb-0">
                 Licitaciones Próximas a vencer año {{ date('Y') }}
             </h1>
         </div>
-    </div> --}}
+    </div>
 
      <!-- Tarjeta contenedora -->
     <div class="card border-0 shadow-sm">
